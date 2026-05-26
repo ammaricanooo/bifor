@@ -74,7 +74,7 @@ export default function Rpl() {
                         </div>
 
                         <div className="space-y-8">
-                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70">Teknik Komputer dan Jaringan</h1>
+                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70 dark:from-gray-100 dark:via-gray-100 dark:to-gray-100/70">Teknik Komputer dan Jaringan</h1>
 
                             <div className="relative">
                                 {/* Decorative Elements */}
@@ -98,13 +98,13 @@ export default function Rpl() {
                                 </div>
                             </div>
                             <div className="space-y-4">
-                                <p className="text-gray-600 md:text-xl">Dalami fondasi penting dari infrastruktur digital masa kini dengan mempelajari jaringan komputer, manajemen server, dan keamanan siber secara menyeluruh. Jurusan ini membekalimu dengan keterampilan teknis dan praktis yang dibutuhkan untuk merancang, mengelola, dan mengamankan sistem jaringan—baik dalam skala kecil (SOHO) hingga enterprise-level.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Dalami fondasi penting dari infrastruktur digital masa kini dengan mempelajari jaringan komputer, manajemen server, dan keamanan siber secara menyeluruh. Jurusan ini membekalimu dengan keterampilan teknis dan praktis yang dibutuhkan untuk merancang, mengelola, dan mengamankan sistem jaringan—baik dalam skala kecil (SOHO) hingga enterprise-level.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Kamu akan belajar bagaimana cara membangun topologi jaringan, mengatur protokol komunikasi data, mengelola server berbasis Linux maupun Windows, hingga menangani ancaman dan serangan siber dengan teknik pertahanan yang mutakhir.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Kamu akan belajar bagaimana cara membangun topologi jaringan, mengatur protokol komunikasi data, mengelola server berbasis Linux maupun Windows, hingga menangani ancaman dan serangan siber dengan teknik pertahanan yang mutakhir.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Tidak hanya teori, pembelajaran akan difokuskan pada praktik langsung di lab, simulasi kasus nyata, serta pembekalan sertifikasi industri seperti CCNA, MikroTik, atau CompTIA Security+ (tergantung institusi).
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Tidak hanya teori, pembelajaran akan difokuskan pada praktik langsung di lab, simulasi kasus nyata, serta pembekalan sertifikasi industri seperti CCNA, MikroTik, atau CompTIA Security+ (tergantung institusi).
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Cocok bagi kamu yang ingin menjadi network administrator, IT support specialist, cybersecurity analyst, infrastruktur engineer, atau network architect di masa depan. Dengan perkembangan teknologi dan kebutuhan keamanan data yang semakin kompleks, profesional di bidang ini menjadi salah satu yang paling dicari di era transformasi digital.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Cocok bagi kamu yang ingin menjadi network administrator, IT support specialist, cybersecurity analyst, infrastruktur engineer, atau network architect di masa depan. Dengan perkembangan teknologi dan kebutuhan keamanan data yang semakin kompleks, profesional di bidang ini menjadi salah satu yang paling dicari di era transformasi digital.
                                 </p>
                             </div>
                         </div>

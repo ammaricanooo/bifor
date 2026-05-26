@@ -16,19 +16,19 @@ export default function Testimonials() {
             quote: "Dulu saya sama sekali tidak paham coding. Sekarang, saya bisa membangun website sendiri dari nol. Terima kasih SMK Bina Informatika atas bimbingannya!",
             name: "Ammar Abdul Malik",
             role: "Murid XI RPL",
-            avatar: "/vercel.svg?height=64&width=64",
+            avatar: "/ammar.jpeg",
         },
         {
             quote: "Belajar desain di sini seru banget! Materinya up-to-date dan langsung bisa dipraktikkan ke proyek nyata.",
             name: "Arbi Al Ghozali",
             role: "Murid XI RPL",
-            avatar: "/vercel.svg?height=64&width=64",
+            avatar: "/ammar-2.jpeg",
         },
         {
             quote: "Pembelajaran jaringan di SMK ini mudah dipahami dan langsung praktik. Saya jadi cepat menguasai dasar-dasarnya.",
             name: "Irfan",
             role: "Murid XI RPL",
-            avatar: "/vercel.svg?height=64&width=64",
+            avatar: "/ammar-3.jpeg",
         },
     ];
 
@@ -112,7 +112,7 @@ export default function Testimonials() {
                                             alt={testimonial.name}
                                             width={48}
                                             height={48}
-                                            className="object-cover"
+                                            className="object-cover w-full h-full"
                                         />
                                     </div>
                                     <div>

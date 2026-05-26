@@ -74,7 +74,7 @@ export default function Rpl() {
                         </div>
 
                         <div className="space-y-8">
-                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70">Perbankan dan Keuangan Mikro</h1>
+                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70 dark:from-gray-100 dark:via-gray-100 dark:to-gray-100/70">Perbankan dan Keuangan Mikro</h1>
 
                             <div className="relative">
                                 {/* Decorative Elements */}
@@ -98,13 +98,13 @@ export default function Rpl() {
                                 </div>
                             </div>
                             <div className="space-y-4">
-                                <p className="text-gray-600 md:text-xl">Jurusan Perbankan dan Keuangan Mikro (PKM) dirancang untuk membekali mahasiswa dengan kompetensi di bidang manajemen keuangan, akuntansi, serta layanan perbankan yang terintegrasi dengan teknologi digital. Dalam program ini, mahasiswa mempelajari prinsip-prinsip dasar hingga lanjutan dalam pengelolaan keuangan pribadi dan lembaga, pencatatan akuntansi yang akurat, serta analisis keuangan untuk pengambilan keputusan yang strategis.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Jurusan Perbankan dan Keuangan Mikro (PKM) dirancang untuk membekali mahasiswa dengan kompetensi di bidang manajemen keuangan, akuntansi, serta layanan perbankan yang terintegrasi dengan teknologi digital. Dalam program ini, mahasiswa mempelajari prinsip-prinsip dasar hingga lanjutan dalam pengelolaan keuangan pribadi dan lembaga, pencatatan akuntansi yang akurat, serta analisis keuangan untuk pengambilan keputusan yang strategis.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Seiring dengan perkembangan teknologi finansial (fintech), mahasiswa juga diperkenalkan pada sistem perbankan digital, termasuk layanan mobile banking, e-wallet, hingga transaksi non-tunai. Dengan pendekatan praktis dan studi kasus terkini, program ini mendorong pemahaman terhadap transformasi digital dalam dunia keuangan serta tantangan yang menyertainya.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Seiring dengan perkembangan teknologi finansial (fintech), mahasiswa juga diperkenalkan pada sistem perbankan digital, termasuk layanan mobile banking, e-wallet, hingga transaksi non-tunai. Dengan pendekatan praktis dan studi kasus terkini, program ini mendorong pemahaman terhadap transformasi digital dalam dunia keuangan serta tantangan yang menyertainya.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Selain berfokus pada sektor perbankan formal, PKM juga menaruh perhatian khusus pada keuangan mikro—yakni sistem keuangan yang mendukung masyarakat kecil dan pelaku usaha mikro. Mahasiswa diajak untuk memahami mekanisme pembiayaan mikro, pengelolaan koperasi, serta strategi pemberdayaan ekonomi berbasis komunitas.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Selain berfokus pada sektor perbankan formal, PKM juga menaruh perhatian khusus pada keuangan mikro—yakni sistem keuangan yang mendukung masyarakat kecil dan pelaku usaha mikro. Mahasiswa diajak untuk memahami mekanisme pembiayaan mikro, pengelolaan koperasi, serta strategi pemberdayaan ekonomi berbasis komunitas.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Lulusan program ini memiliki peluang karier yang luas, mulai dari menjadi staf di bank konvensional dan digital, analis keuangan, hingga manajer keuangan di koperasi atau lembaga keuangan mikro. Program ini juga cocok bagi mereka yang bercita-cita menjadi wirausahawan, karena memberikan landasan kuat dalam mengelola keuangan usaha secara mandiri dan profesional.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Lulusan program ini memiliki peluang karier yang luas, mulai dari menjadi staf di bank konvensional dan digital, analis keuangan, hingga manajer keuangan di koperasi atau lembaga keuangan mikro. Program ini juga cocok bagi mereka yang bercita-cita menjadi wirausahawan, karena memberikan landasan kuat dalam mengelola keuangan usaha secara mandiri dan profesional.
                                 </p>
                             </div>
                         </div>

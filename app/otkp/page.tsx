@@ -74,7 +74,7 @@ export default function Rpl() {
                         </div>
 
                         <div className="space-y-8">
-                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70">Otomatisasi Tata Kelola Perkantoran</h1>
+                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70 dark:from-gray-100 dark:via-gray-100 dark:to-gray-100/70">Otomatisasi Tata Kelola Perkantoran</h1>
 
                             <div className="relative">
                                 {/* Decorative Elements */}
@@ -98,13 +98,13 @@ export default function Rpl() {
                                 </div>
                             </div>
                             <div className="space-y-4">
-                                <p className="text-gray-600 md:text-xl">Otomatisasi dan Tata Kelola Perkantoran (OTKP) dirancang untuk membekali siswa dengan keterampilan administrasi perkantoran modern yang selaras dengan kebutuhan dunia kerja masa kini. Di era digital yang serba cepat, kemampuan mengelola informasi, dokumen, dan komunikasi secara efisien menjadi sangat penting. Oleh karena itu, program ini memberikan pemahaman menyeluruh tentang tata kelola kantor yang profesional dan berbasis teknologi.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Otomatisasi dan Tata Kelola Perkantoran (OTKP) dirancang untuk membekali siswa dengan keterampilan administrasi perkantoran modern yang selaras dengan kebutuhan dunia kerja masa kini. Di era digital yang serba cepat, kemampuan mengelola informasi, dokumen, dan komunikasi secara efisien menjadi sangat penting. Oleh karena itu, program ini memberikan pemahaman menyeluruh tentang tata kelola kantor yang profesional dan berbasis teknologi.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Mahasiswa OTKP mempelajari berbagai aspek administrasi perkantoran, mulai dari pengarsipan digital, pengelolaan jadwal dan surat-menyurat elektronik, hingga penggunaan aplikasi perkantoran seperti Microsoft Office, Google Workspace, dan perangkat lunak manajemen dokumen lainnya. Selain itu, mereka juga dilatih dalam etika komunikasi bisnis, pelayanan pelanggan, serta keterampilan organisasi dan kerja tim.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Mahasiswa OTKP mempelajari berbagai aspek administrasi perkantoran, mulai dari pengarsipan digital, pengelolaan jadwal dan surat-menyurat elektronik, hingga penggunaan aplikasi perkantoran seperti Microsoft Office, Google Workspace, dan perangkat lunak manajemen dokumen lainnya. Selain itu, mereka juga dilatih dalam etika komunikasi bisnis, pelayanan pelanggan, serta keterampilan organisasi dan kerja tim.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Tidak hanya fokus pada keterampilan teknis, program ini juga menanamkan nilai-nilai profesionalisme, ketepatan waktu, tanggung jawab, dan disiplin yang tinggi. Lingkungan belajar yang meniru situasi kantor sesungguhnya membantu siswa memahami alur kerja dan prosedur administrasi secara praktis.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Tidak hanya fokus pada keterampilan teknis, program ini juga menanamkan nilai-nilai profesionalisme, ketepatan waktu, tanggung jawab, dan disiplin yang tinggi. Lingkungan belajar yang meniru situasi kantor sesungguhnya membantu siswa memahami alur kerja dan prosedur administrasi secara praktis.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Lulusan OTKP sangat dibutuhkan di berbagai sektor, baik pemerintahan maupun swasta. Mereka siap mengisi posisi sebagai staf administrasi, sekretaris, asisten manajer, operator data, hingga tenaga administrasi di perusahaan multinasional. Dengan bekal keterampilan yang adaptif terhadap teknologi, lulusan juga mampu mengikuti perkembangan dunia kerja yang terus berubah dan menuntut efisiensi tinggi.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Lulusan OTKP sangat dibutuhkan di berbagai sektor, baik pemerintahan maupun swasta. Mereka siap mengisi posisi sebagai staf administrasi, sekretaris, asisten manajer, operator data, hingga tenaga administrasi di perusahaan multinasional. Dengan bekal keterampilan yang adaptif terhadap teknologi, lulusan juga mampu mengikuti perkembangan dunia kerja yang terus berubah dan menuntut efisiensi tinggi.
                                 </p>
                             </div>
                         </div>

@@ -74,7 +74,7 @@ export default function Rpl() {
                         </div>
 
                         <div className="space-y-8">
-                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70">Rekayasa Perangkat Lunak</h1>
+                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70 dark:from-gray-100 dark:via-gray-100 dark:to-gray-100/70">Rekayasa Perangkat Lunak</h1>
 
                             <div className="relative">
                                 {/* Decorative Elements */}
@@ -98,13 +98,13 @@ export default function Rpl() {
                                 </div>
                             </div>
                             <div className="space-y-4">
-                                <p className="text-gray-600 md:text-xl">Bangun masa depanmu di dunia teknologi digital. Program ini dirancang untuk membekali kamu dengan keterampilan dan pengetahuan yang komprehensif dalam dunia pemrograman, pembuatan aplikasi, dan pengembangan solusi teknologi modern. Kamu akan belajar mulai dari dasar logika pemrograman hingga mampu membangun aplikasi web dan mobile yang kompleks serta terintegrasi dengan berbagai layanan digital.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Bangun masa depanmu di dunia teknologi digital. Program ini dirancang untuk membekali kamu dengan keterampilan dan pengetahuan yang komprehensif dalam dunia pemrograman, pembuatan aplikasi, dan pengembangan solusi teknologi modern. Kamu akan belajar mulai dari dasar logika pemrograman hingga mampu membangun aplikasi web dan mobile yang kompleks serta terintegrasi dengan berbagai layanan digital.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Tidak hanya itu, kamu juga akan dikenalkan dengan berbagai teknologi mutakhir yang tengah merevolusi dunia—mulai dari Artificial Intelligence (AI) yang mengotomatiskan proses berpikir, Internet of Things (IoT) yang menghubungkan perangkat ke internet, hingga cloud computing, big data, dan cybersecurity yang menjadi tulang punggung transformasi digital global.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Tidak hanya itu, kamu juga akan dikenalkan dengan berbagai teknologi mutakhir yang tengah merevolusi dunia—mulai dari Artificial Intelligence (AI) yang mengotomatiskan proses berpikir, Internet of Things (IoT) yang menghubungkan perangkat ke internet, hingga cloud computing, big data, dan cybersecurity yang menjadi tulang punggung transformasi digital global.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Program ini bukan hanya mengajarkan keterampilan teknis, tetapi juga mengasah kemampuan problem-solving, berpikir kritis, serta mindset inovatif yang sangat dibutuhkan di dunia industri saat ini. Cocok untuk siapa saja yang ingin berkarier sebagai developer profesional, software engineer, data analyst, AI specialist, IoT engineer, atau bahkan menjadi founder startup teknologi yang mampu menciptakan solusi nyata untuk masyarakat.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Program ini bukan hanya mengajarkan keterampilan teknis, tetapi juga mengasah kemampuan problem-solving, berpikir kritis, serta mindset inovatif yang sangat dibutuhkan di dunia industri saat ini. Cocok untuk siapa saja yang ingin berkarier sebagai developer profesional, software engineer, data analyst, AI specialist, IoT engineer, atau bahkan menjadi founder startup teknologi yang mampu menciptakan solusi nyata untuk masyarakat.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Dengan pembelajaran berbasis proyek nyata dan bimbingan dari mentor berpengalaman, kamu akan mendapatkan pengalaman langsung dalam membangun produk digital yang siap digunakan di dunia nyata.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Dengan pembelajaran berbasis proyek nyata dan bimbingan dari mentor berpengalaman, kamu akan mendapatkan pengalaman langsung dalam membangun produk digital yang siap digunakan di dunia nyata.
                                 </p>
                             </div>
                         </div>

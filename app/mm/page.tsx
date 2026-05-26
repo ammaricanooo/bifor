@@ -74,7 +74,7 @@ export default function Rpl() {
                         </div>
 
                         <div className="space-y-8">
-                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70">Multimedia</h1>
+                            <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-gray-900 via-gray-900 to-gray-900/70 dark:from-gray-100 dark:via-gray-100 dark:to-gray-100/70">Multimedia</h1>
 
                             <div className="relative">
                                 {/* Decorative Elements */}
@@ -98,13 +98,13 @@ export default function Rpl() {
                                 </div>
                             </div>
                             <div className="space-y-4">
-                                <p className="text-gray-600 md:text-xl">Masuki dunia industri kreatif yang penuh peluang dengan mempelajari desain grafis, animasi, video, dan pembuatan konten digital secara mendalam. Jurusan Multimedia membekalimu dengan keterampilan teknis dan kreatif yang dibutuhkan untuk merancang karya visual yang menarik dan inovatif. Kamu akan belajar untuk menciptakan desain grafis, membuat animasi, serta mengedit video yang siap pakai untuk berbagai platform media digital.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Masuki dunia industri kreatif yang penuh peluang dengan mempelajari desain grafis, animasi, video, dan pembuatan konten digital secara mendalam. Jurusan Multimedia membekalimu dengan keterampilan teknis dan kreatif yang dibutuhkan untuk merancang karya visual yang menarik dan inovatif. Kamu akan belajar untuk menciptakan desain grafis, membuat animasi, serta mengedit video yang siap pakai untuk berbagai platform media digital.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Di program ini, kamu akan menguasai software desain profesional seperti Adobe Photoshop, Illustrator, After Effects, Premiere Pro, dan banyak lagi. Selain itu, kamu juga akan memahami dasar-dasar pengembangan konten digital yang relevan dengan tren terbaru di dunia sosial media, pemasaran digital, dan platform video.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Di program ini, kamu akan menguasai software desain profesional seperti Adobe Photoshop, Illustrator, After Effects, Premiere Pro, dan banyak lagi. Selain itu, kamu juga akan memahami dasar-dasar pengembangan konten digital yang relevan dengan tren terbaru di dunia sosial media, pemasaran digital, dan platform video.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Materi pembelajaran yang diberikan dirancang untuk menciptakan profesional yang siap berkarier di berbagai industri kreatif, baik di perusahaan media, agensi periklanan, produksi film, game, hingga menjadi freelancer atau content creator.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Materi pembelajaran yang diberikan dirancang untuk menciptakan profesional yang siap berkarier di berbagai industri kreatif, baik di perusahaan media, agensi periklanan, produksi film, game, hingga menjadi freelancer atau content creator.
                                 </p>
-                                <p className="text-gray-600 md:text-xl">Dengan praktik langsung, kamu akan diberi kesempatan untuk mengerjakan proyek-proyek nyata yang mencakup pembuatan konten untuk website, iklan digital, film pendek, animasi, hingga desain untuk brand dan media sosial.
+                                <p className="text-gray-600 dark:text-gray-100 md:text-xl">Dengan praktik langsung, kamu akan diberi kesempatan untuk mengerjakan proyek-proyek nyata yang mencakup pembuatan konten untuk website, iklan digital, film pendek, animasi, hingga desain untuk brand dan media sosial.
                                 </p>
                             </div>
                         </div>
